@@ -1,16 +1,24 @@
-## Hi there 👋
+👋 Hi, I'm Syed Alam Jan (Developer SAJ)
 
-<!--
-**DeveloperSAJ/DeveloperSAJ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full Stack Developer passionate about building modern web & mobile applications. Experienced in frontend, backend, databases, and DevOps.
 
-Here are some ideas to get you started:
+🛠️ My Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Frontend: HTML5, CSS3, JavaScript (ES6+), React.js, Next.js, TypeScript
+Backend: Node.js, Express.js
+Databases: MongoDB, PostgreSQL
+DevOps & Tooling: Git, GitHub, Docker, GitHub Actions (CI/CD), Vercel, Render, Railway, Postman
+
+💡 About Me
+
+Building scalable and performant applications
+
+Exploring full stack development, DevOps, and cloud deployments
+
+Always learning new technologies and creating useful projects
+
+📫 Connect With Me
+
+portfolio: portfolio981.vercel.app
+
+Email: developersaj981@gmail.com
