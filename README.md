@@ -18,17 +18,6 @@ I'm a Full Stack Developer passionate about building modern, scalable web applic
 
 **Currently Learning:** 🐍 Python
 
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DeveloperSAJ&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeveloperSAJ&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
-</p>
-
----
-
 ## 🚀 About Me
 
 * 🔨 Building full stack projects
