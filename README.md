@@ -1,24 +1,49 @@
-👋 Hi, I'm Syed Alam Jan (Developer SAJ)
+# 👋 Hi, I'm Syed Alam Jan
 
-Full Stack Developer passionate about building modern web & mobile applications. Experienced in frontend, backend, databases, and DevOps.
+### 💻 Full Stack Developer | Python Learner
 
-🛠️ My Tech Stack
+I'm a Full Stack Developer passionate about building modern, scalable web applications. I work with frontend, backend, databases, and DevOps, and I'm currently expanding my skills with Python.
 
-Frontend: HTML5, CSS3, JavaScript (ES6+), React.js, Next.js, TypeScript
-Backend: Node.js, Express.js
-Databases: MongoDB, PostgreSQL
-DevOps & Tooling: Git, GitHub, Docker, GitHub Actions (CI/CD), Vercel, Render, Railway, Postman
+---
 
-💡 About Me
+## 🛠️ Tech Stack
 
-Building scalable and performant applications
+**Frontend:** HTML5, CSS3, JavaScript, React.js, Next.js, TypeScript
 
-Exploring full stack development, DevOps, and cloud deployments
+**Backend:** Node.js, Express.js
 
-Always learning new technologies and creating useful projects
+**Databases:** MongoDB, PostgreSQL
 
-📫 Connect With Me
+**DevOps & Tools:** Git, GitHub, Docker, GitHub Actions, Vercel, Render, Railway, Postman
 
-portfolio: portfolio981.vercel.app
+**Currently Learning:** 🐍 Python
 
-Email: developersaj981@gmail.com
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=DeveloperSAJ&show_icons=true&theme=tokyonight&hide_border=true" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DeveloperSAJ&layout=compact&theme=tokyonight&hide_border=true" height="170"/>
+</p>
+
+---
+
+## 🚀 About Me
+
+* 🔨 Building full stack projects
+* 🐍 Learning Python
+* ⚙️ Exploring automation and DevOps
+* 📚 Always learning and improving
+
+---
+
+## 📫 Connect With Me
+
+🌐 **Portfolio:** [portfolio981.vercel.app](https://portfolio981.vercel.app)
+
+📧 **Email:** [developersaj981@gmail.com](mailto:developersaj981@gmail.com)
+
+---
+
+### ⚡ Keep Building. Keep Learning. 🚀
